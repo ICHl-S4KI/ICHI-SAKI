@@ -126,10 +126,13 @@
 <img width="755" height="525" alt="1000326153" src="https://github.com/user-attachments/assets/bcf3bc68-c476-4a1c-8569-ae73c9d2b155" />
 
 
-57. i just realized how hard it is to list 100 things about one specific thing so i'll pick this back up and finish it when i come up with more reasons
+57. look at the difference omg
+<img width="1152" height="2048" alt="1000326371" src="https://github.com/user-attachments/assets/487587a6-a55a-4324-b6a4-46b2a1258ed1" />
+> for context this means that ichika has said saki's name 320 TIMES. THREE HUNDRED AND TWENTY. 124 times more than honami in second place, and 189 times more than MIKU. 😭 holy sweep bro
 
+ 
 
-
+58. ok im running out of ideas + im lazy so i will add to this when i feel like it
 
 
 
