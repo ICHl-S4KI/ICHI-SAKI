@@ -128,7 +128,7 @@
 
 57. look at the difference omg
 <img width="1152" height="2048" alt="1000326371" src="https://github.com/user-attachments/assets/487587a6-a55a-4324-b6a4-46b2a1258ed1" />
-> for context this means that ichika has said saki's name 320 TIMES. THREE HUNDRED AND TWENTY. 124 times more than honami in second place, and 189 times more than MIKU. 😭 holy sweep bro
+> for context this means that saki has said ichika's's name 320 TIMES. THREE HUNDRED AND TWENTY. 124 times more than honami in second place, and 189 times more than MIKU. 😭 holy sweep bro
 
  
 
